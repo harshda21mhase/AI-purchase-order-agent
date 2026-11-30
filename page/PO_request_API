@@ -1,0 +1,105 @@
+
+namespace DefaultPublisher;
+
+page 50730 "PO Agent Request API"
+{
+    PageType = API;
+
+    APIPublisher = 'defaultPublisher';
+    APIGroup = 'purchaseAgent';
+    APIVersion = 'v1.0';
+
+    EntityName = 'poAgentRequest';
+    EntitySetName = 'poAgentRequests';
+
+    SourceTable = "PO Agent Request";
+    ODataKeyFields = SystemId;
+
+    InsertAllowed = false;
+    ModifyAllowed = true;
+    DeleteAllowed = false;
+
+    layout
+    {
+        area(Content)
+        {
+            repeater(General)
+            {
+                field(id; Rec.SystemId)
+                {
+                    Caption = 'ID';
+                }
+
+                field(requestEntryNo; Rec."Request Entry No")
+                {
+                    Caption = 'Request Entry No.';
+                }
+
+                field(sourceType; Rec."Source Type")
+                {
+                    Caption = 'Source Type';
+                }
+
+                field(requestText; Rec."Request Text")
+                {
+                    Caption = 'Request Text';
+                }
+
+                field(senderEmail; Rec."Sender Email")
+                {
+                    Caption = 'Sender Email';
+                }
+
+                field(emailSubject; Rec."Email Subject")
+                {
+                    Caption = 'Email Subject';
+                }
+
+                field(externalMessageId; Rec."External Message ID")
+                {
+                    Caption = 'External Message ID';
+                }
+
+                field(receivedDateTime; Rec."Received DateTime")
+                {
+                    Caption = 'Received DateTime';
+                }
+
+                field(status; Rec.Status)
+                {
+                    Caption = 'Status';
+                }
+
+                field(aiAnalysisResult; Rec."AI Analysis Result")
+                {
+                    Caption = 'AI Analysis Result';
+                }
+
+                field(requesterUserId; Rec."Requester User ID")
+                {
+                    Caption = 'Requester User ID';
+                }
+
+                field(attachmentReceived; Rec."Attachment Received")
+                {
+                    Caption = 'Attachment Received';
+                }
+
+                field(purchaseRequestNo; Rec."Purchase Request No.")
+                {
+                    Caption = 'Purchase Request No.';
+                }
+
+                field(taskId; Rec."Task ID")
+                {
+                    Caption = 'Task ID';
+                }
+
+                field(lastError; Rec."Last Error")
+                {
+                    Caption = 'Last Error';
+                }
+            }
+        }
+    }
+}
