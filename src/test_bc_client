@@ -109,5 +109,6 @@ for record in records:
           record.get("purchaseRequestNo"))
     print("Request Text:",
           record.get("requestText"))
+print()
 
 print("\nAPI TEST COMPLETED")
