@@ -1,0 +1,10 @@
+namespace DefaultPublisher;
+
+permissionset 50731 "PO AGENT API"
+{
+    Assignable = true;
+    Caption = 'PO Agent API Access';
+
+    Permissions =
+        tabledata "PO Agent Request" = RM;
+}
